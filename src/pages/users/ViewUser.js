@@ -9,7 +9,7 @@ export default function ViewUser() {
   const navigate = useNavigate();
 
   const users = JSON.parse(localStorage.getItem("users")) || [];
-  const user = users.find((u) => u.id == id);
+  const user = users.find((u) => u.id === id);
 
   if (!user) {
     return <h3 className="text-center mt-5">User Not Found</h3>;

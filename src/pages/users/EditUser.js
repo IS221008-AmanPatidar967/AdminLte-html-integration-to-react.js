@@ -10,7 +10,7 @@ export default function EditUser() {
   const navigate = useNavigate();
 
   const users = JSON.parse(localStorage.getItem("users")) || [];
-  const userIndex = users.findIndex((u) => u.id == id);
+  const userIndex = users.findIndex((u) => u.id === id);
   const userData = users[userIndex];
 
   const [form, setForm] = useState(userData);

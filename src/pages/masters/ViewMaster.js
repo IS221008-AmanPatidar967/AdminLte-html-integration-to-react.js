@@ -9,7 +9,7 @@ export default function ViewMaster() {
   const navigate = useNavigate();
 
   const masters = JSON.parse(localStorage.getItem("masters")) || [];
-  const master = masters.find((u) => u.id == id);
+  const master = masters.find((u) => u.id === id);
 
   if (!master) {
     return <h3 className="text-center mt-5">Master Not Found</h3>;
